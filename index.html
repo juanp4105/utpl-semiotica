@@ -271,11 +271,16 @@ h1{
       url: 'https://claude.ai/artifact/2CzBE67iH6SnPF2TdNMZGc' },
     { n: 7, titulo: 'Dimensiones del Signo: denotación, connotación, sincronía y diacronía', estado: 'lista',
       detalle: '13 diapositivas · ≈ 8.8 min de narración · 3 comprobaciones.',
-      url: 'https://claude.ai/artifact/CZDxYZAZhnZJhmrwZUqss3' }
+      url: 'https://claude.ai/artifact/CZDxYZAZhnZJhmrwZUqss3' },
+    { n: 8, titulo: 'Repaso general · primer bimestre', estado: 'repaso',
+      detalle: 'Sin diapositivas: repaso general de las semanas 1 a 7.',
+      url: 'https://utpl.zoom.us/rec/play/okidoF4umU-2l5AbSM9nAGzCGZIEfgx8Df8NAu5Qqi8PdgwPET7LZDwn25lvn2knmlT0N1NXrcgDhccW.v_10atKnr8-k7sj_?accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&oldStyle=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Futpl.zoom.us%2Frec%2Fshare%2FSlB3vr4DpfpwVB2dpBkoYAKulV9_Q-vdF1tZ6Fj0aRacYpSjX2UPsy_TKiCicRW0.LST9QTlZKuN28ffa' },
+    { n: 9, titulo: 'La Comunicación: los códigos y la comunicación', estado: 'lista',
+      detalle: '14 diapositivas · ≈ 7.2 min de narración · 3 comprobaciones.',
+      url: 'https://claude.ai/artifact/96e5Z9Jgy4BwLCHEHmpAJq' }
   ];
-  for (var i = 8; i <= 16; i++) {
-    if (i === 8) semanas.push({ n: i, estado: 'repaso', titulo: 'Repaso general · primer bimestre', detalle: 'Sin diapositivas: repaso general de las semanas 1 a 7.' });
-    else if (i === 16) semanas.push({ n: i, estado: 'repaso', titulo: 'Repaso general · segundo bimestre', detalle: 'Sin diapositivas: repaso general de las semanas 9 a 15.' });
+  for (var i = 10; i <= 16; i++) {
+    if (i === 16) semanas.push({ n: i, estado: 'repaso', titulo: 'Repaso general · segundo bimestre', detalle: 'Sin diapositivas: repaso general de las semanas 9 a 15.' });
     else semanas.push({ n: i, estado: 'pendiente' });
   }
 
@@ -318,6 +323,7 @@ h1{
         '<div class="fila-top"><span class="num">' + numTxt + '</span><span class="chip repaso">Repaso</span></div>' +
         '<h2 class="titulo-semana">' + s.titulo + '</h2>' +
         '<p class="detalle">' + s.detalle + '</p>' +
+        (s.url ? '<a class="accion" href="' + s.url + '" target="_blank" rel="noopener" data-semana="semana-' + s.n + '" onclick="window.registrarClic && window.registrarClic(this.dataset.semana)">Ver la grabación ' + icono + '</a>' : '') +
         '</article>';
     }
     return '<article class="tarjeta">' +
