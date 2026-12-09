@@ -1,0 +1,242 @@
+{
+  "nivel": "grado",
+  "facultad": "Ciencias Sociales, Educación y Humanidades",
+  "carrera": "Comunicación",
+  "asignatura": "Semiótica",
+  "periodo": "Octubre 2026 – febrero 2027",
+  "modalidad": "En línea",
+  "docente": {
+    "nombre": "Juan Pablo Arrobo Agila",
+    "titulo": "Ph.D.",
+    "correo": "jparrobo1@utpl.edu.ec",
+    "foto": "activos/docente.jpg"
+  },
+  "repositorio": {
+    "organizacion": "",
+    "nombre": "utpl-semiotica"
+  },
+  "presentacion": "Catorce lecciones narradas que recorren los fundamentos de la semiótica, desde el signo lingüístico hasta los códigos de la comunicación digital contemporánea.",
+  "contador": {
+    "activo": true,
+    "espacio": "utpl-semiotica-juanp4105",
+    "clave": "visitas",
+    "desfase": 149
+  },
+  "puerta": {
+    "activa": true,
+    "prefijo": "SEM",
+    "apps_script_url": "https://script.google.com/macros/s/AKfycbyfqMdGXKhq-VWS8vNISHiyhPz9dbo0LIwZIUoj8bqlcJ6vGi4MWhbNBGAjMiqwOOoX/exec",
+    "primera_semana": 5,
+    "codigo_docente": "SEM-PROFE",
+    "clave_navegador": "semiotica_codigo"
+  },
+  "semanas": [
+    {
+      "n": 1,
+      "unidad": "",
+      "titulo": "Conceptos de semiótica",
+      "temas": [
+        "Origen del término y las dos tradiciones: semiología (Saussure) y semiótica (Peirce)",
+        "Definición de la semiótica y su campo de estudio",
+        "Las tres generaciones de la semiótica: estructural, textual y sociosemiótica",
+        "Las tres ramas de Charles Morris: semántica, sintáctica y pragmática",
+        "Ejemplos aplicados: signos cotidianos y semiótica de los emojis"
+      ],
+      "estado": "publicada",
+      "url": "semana-01/index.html",
+      "detalle": "22 diapositivas · ≈ 10 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 22,
+      "clave": "a2_leccion_semiotica-semana-01_v5"
+    },
+    {
+      "n": 2,
+      "unidad": "",
+      "titulo": "El signo lingüístico",
+      "temas": [
+        "El signo lingüístico: significante y significado",
+        "Lenguaje, lengua y habla según Saussure",
+        "Características del lenguaje humano frente a la comunicación animal",
+        "Las seis funciones del lenguaje de Jakobson",
+        "El lenguaje como sistema simbólico"
+      ],
+      "estado": "publicada",
+      "url": "semana-02/index.html",
+      "detalle": "14 diapositivas · ≈ 7 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 14,
+      "clave": "a2_leccion_semiotica-semana-02_v1"
+    },
+    {
+      "n": 3,
+      "unidad": "",
+      "titulo": "El signo lingüístico y las formas del lenguaje",
+      "temas": [
+        "Formas del lenguaje: verbal, no verbal, fonético, kinésico, proxémico, icónico",
+        "La lengua y el habla según Saussure",
+        "Lenguajes y cultura",
+        "Actividades de análisis de memes"
+      ],
+      "estado": "publicada",
+      "url": "semana-03/index.html",
+      "detalle": "17 diapositivas · ≈ 7 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 17,
+      "clave": "a2_leccion_semiotica-semana-03_v1"
+    },
+    {
+      "n": 4,
+      "unidad": "",
+      "titulo": "Naturaleza, estructura y tipos de signo",
+      "temas": [
+        "Qué es un signo según Peirce",
+        "Diferencia entre signo, señal y símbolo",
+        "Componentes del signo: Saussure y Peirce",
+        "La semiosis infinita",
+        "Tipología de Peirce: ícono, índice, símbolo"
+      ],
+      "estado": "publicada",
+      "url": "semana-04/index.html",
+      "detalle": "15 diapositivas · ≈ 5 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 15,
+      "clave": "a2_leccion_semiotica-semana-04_v1"
+    },
+    {
+      "n": 5,
+      "unidad": "",
+      "titulo": "¿La gramática de los emojis?",
+      "temas": [],
+      "estado": "recurso",
+      "url": "https://claude.ai/artifact/Vv8ZpzC3sDbs1jeMx3oS98",
+      "detalle": "Recurso: presentación sobre la gramática de los emojis."
+    },
+    {
+      "n": 6,
+      "unidad": "",
+      "titulo": "La Anatomía del Sentido: el signo según Saussure",
+      "temas": [
+        "La díada de Saussure: significante y significado",
+        "La arbitrariedad del signo",
+        "Los ejes sintagmático y paradigmático",
+        "El signo en la cultura digital y el branding",
+        "Taller práctico de análisis de memes"
+      ],
+      "estado": "publicada",
+      "url": "semana-06/index.html",
+      "detalle": "15 diapositivas · ≈ 8 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 15,
+      "clave": "a2_leccion_semiotica-semana6-signo-saussure_v1"
+    },
+    {
+      "n": 7,
+      "unidad": "",
+      "titulo": "Dimensiones del Signo: denotación, connotación, sincronía y diacronía",
+      "temas": [
+        "Denotación y connotación",
+        "El mito cultural de Roland Barthes",
+        "El receptor activo de Umberto Eco",
+        "Sincronía y diacronía",
+        "Aplicación al análisis semiótico contemporáneo"
+      ],
+      "estado": "publicada",
+      "url": "semana-07/index.html",
+      "detalle": "13 diapositivas · ≈ 9 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 13,
+      "clave": "a2_leccion_semiotica-semana7-dimensiones-signo_v1"
+    },
+    {
+      "n": 8,
+      "unidad": "",
+      "titulo": "Repaso general · primer bimestre",
+      "temas": [],
+      "estado": "repaso",
+      "url": "https://utpl.zoom.us/rec/play/okidoF4umU-2l5AbSM9nAGzCGZIEfgx8Df8NAu5Qqi8PdgwPET7LZDwn25lvn2knmlT0N1NXrcgDhccW.v_10atKnr8-k7sj_?accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&oldStyle=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Futpl.zoom.us%2Frec%2Fshare%2FSlB3vr4DpfpwVB2dpBkoYAKulV9_Q-vdF1tZ6Fj0aRacYpSjX2UPsy_TKiCicRW0.LST9QTlZKuN28ffa",
+      "detalle": "Sin diapositivas: repaso general de las semanas 1 a 7."
+    },
+    {
+      "n": 9,
+      "unidad": "",
+      "titulo": "La Comunicación: los códigos y la comunicación",
+      "temas": [
+        "Los cinco elementos de la comunicación",
+        "El proceso comunicacional: codificación, transmisión, interpretación, retroalimentación",
+        "Los tres modelos de comunicación: lineal, interactivo, transaccional",
+        "Comunicación y cultura",
+        "Barreras y ruido en la comunicación"
+      ],
+      "estado": "publicada",
+      "url": "semana-09/index.html",
+      "detalle": "14 diapositivas · ≈ 7 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 14,
+      "clave": "a2_leccion_semiotica-semana9-codigos-comunicacion_v1"
+    },
+    {
+      "n": 10,
+      "unidad": "",
+      "titulo": "Los Códigos Lingüísticos: La Arquitectura del Significado",
+      "temas": [
+        "Los cinco niveles del código lingüístico",
+        "Nivel fonológico, morfológico y sintáctico",
+        "Nivel semántico y pragmático (implicaturas)",
+        "Evolución de los códigos en medios digitales: emojis como marcadores pragmáticos",
+        "La construcción semiótica del significado"
+      ],
+      "estado": "publicada",
+      "url": "semana-10/index.html",
+      "detalle": "12 diapositivas · ≈ 7 min de narración con subtítulos · 3 comprobaciones",
+      "diapositivas": 12,
+      "clave": "a2_leccion_semiotica-semana10-codigos-linguisticos_v1"
+    },
+    {
+      "n": 11,
+      "unidad": "",
+      "titulo": "Por definir",
+      "temas": [],
+      "estado": "pendiente",
+      "url": "",
+      "detalle": ""
+    },
+    {
+      "n": 12,
+      "unidad": "",
+      "titulo": "Por definir",
+      "temas": [],
+      "estado": "pendiente",
+      "url": "",
+      "detalle": ""
+    },
+    {
+      "n": 13,
+      "unidad": "",
+      "titulo": "Por definir",
+      "temas": [],
+      "estado": "pendiente",
+      "url": "",
+      "detalle": ""
+    },
+    {
+      "n": 14,
+      "unidad": "",
+      "titulo": "Por definir",
+      "temas": [],
+      "estado": "pendiente",
+      "url": "",
+      "detalle": ""
+    },
+    {
+      "n": 15,
+      "unidad": "",
+      "titulo": "Por definir",
+      "temas": [],
+      "estado": "pendiente",
+      "url": "",
+      "detalle": ""
+    },
+    {
+      "n": 16,
+      "unidad": "",
+      "titulo": "Repaso general · segundo bimestre",
+      "temas": [],
+      "estado": "repaso",
+      "detalle": "Sin diapositivas: repaso general de las semanas 9 a 15.",
+      "url": ""
+    }
+  ]
+}
