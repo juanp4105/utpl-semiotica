@@ -99,14 +99,22 @@
       "clave": "a2_leccion_semiotica-semana-04_v1"
     },
     {
-      "n": 5,
-      "unidad": "",
-      "titulo": "¿La gramática de los emojis?",
-      "temas": [],
-      "estado": "recurso",
-      "url": "https://claude.ai/artifact/Vv8ZpzC3sDbs1jeMx3oS98",
-      "detalle": "Recurso: presentación sobre la gramática de los emojis."
-    },
+  "n": 5,
+  "unidad": "",
+  "titulo": "¿La gramática de los emojis?",
+  "temas": [
+    "Pregunta de investigación: si los emojis siguen una gramática propia",
+    "Marco teórico: la jerarquía de gramáticas de Jackendoff y Wittenberg",
+    "Experimento 1: conversaciones compuestas solo por emojis",
+    "Experimento 2: sustitución de palabras por emojis dentro de una frase",
+    "Relación con Peirce y Saussure: ícono, símbolo y rebus"
+  ],
+  "estado": "publicada",
+  "url": "semana-05/index.html",
+  "detalle": "11 diapositivas · ≈ 9 min de narración con subtítulos · 2 comprobaciones",
+  "diapositivas": 11,
+  "clave": "a2_leccion_semiotica-semana-05_v1"
+},
     {
       "n": 6,
       "unidad": "",
