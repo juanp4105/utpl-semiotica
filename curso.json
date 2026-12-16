@@ -193,23 +193,39 @@
       "clave": "a2_leccion_semiotica-semana10-codigos-linguisticos_v1"
     },
     {
-      "n": 11,
-      "unidad": "",
-      "titulo": "Por definir",
-      "temas": [],
-      "estado": "pendiente",
-      "url": "",
-      "detalle": ""
-    },
+  "n": 11,
+  "unidad": 3,
+  "titulo": "Semiótica del arte, musical y cultural",
+  "temas": [
+    "El arte como sistema de signos",
+    "Códigos visuales y contexto cultural",
+    "Introducción a la semiótica musical",
+    "El sonido y los códigos musicales",
+    "Arte y música como lenguajes semióticos"
+  ],
+  "estado": "publicada",
+  "url": "semana-11/index.html",
+  "detalle": "12 diapositivas · ≈ 5 min de narración con subtítulos · 2 comprobaciones",
+  "diapositivas": 12,
+  "clave": "a2_leccion_semiotica-semana-11_v1"
+},
     {
-      "n": 12,
-      "unidad": "",
-      "titulo": "Por definir",
-      "temas": [],
-      "estado": "pendiente",
-      "url": "",
-      "detalle": ""
-    },
+  "n": 12,
+  "unidad": 3,
+  "titulo": "Semiótica del arte, musical y cultural",
+  "temas": [
+    "El arte como sistema de signos",
+    "Códigos visuales y contexto cultural",
+    "Introducción a la semiótica musical",
+    "El sonido y los códigos musicales",
+    "Arte y música como lenguajes semióticos"
+  ],
+  "estado": "publicada",
+  "url": "semana-12/index.html",
+  "detalle": "12 diapositivas · ≈ 5 min de narración con subtítulos · 2 comprobaciones",
+  "diapositivas": 12,
+  "clave": "a2_leccion_semiotica-semana-12_v1"
+},
     {
       "n": 13,
       "unidad": "",
